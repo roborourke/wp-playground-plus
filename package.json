@@ -1,0 +1,37 @@
+{
+  "name": "wp-playground-plus",
+  "version": "0.1.0",
+  "description": "WordPress Playground CLI wrapper adding custom local hostnames, post-launch WP-CLI commands, and persistent SQLite databases for theme/plugin development.",
+  "keywords": [
+    "wordpress",
+    "playground",
+    "wp-cli",
+    "cli",
+    "local-development",
+    "sqlite",
+    "multisite"
+  ],
+  "license": "MIT",
+  "type": "module",
+  "main": "src/index.js",
+  "bin": {
+    "wp-playground-plus": "bin/wp-playground-plus.js",
+    "wpp": "bin/wp-playground-plus.js"
+  },
+  "engines": {
+    "node": ">=20.18"
+  },
+  "files": [
+    "bin",
+    "src",
+    "README.md"
+  ],
+  "scripts": {
+    "start": "node bin/wp-playground-plus.js"
+  },
+  "dependencies": {
+    "@wp-playground/blueprints": "^3.1.14",
+    "@wp-playground/cli": "^3.1.14",
+    "yargs": "^17.7.2"
+  }
+}

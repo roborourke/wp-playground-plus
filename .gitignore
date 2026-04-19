@@ -1,0 +1,4 @@
+node_modules/
+.wpp-data/
+*.log
+.DS_Store
